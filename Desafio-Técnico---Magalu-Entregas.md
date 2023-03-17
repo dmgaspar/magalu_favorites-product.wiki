@@ -1,4 +1,4 @@
-# Cenário
+## Cenário
 O Magalu está expandindo seus negócios e uma das novas missões do time de
 tecnologia é criar uma funcionalidade de Produtos Favoritos de nossos Clientes, em
 que os nossos aplicativos irão enviar requisições HTTP para um novo backend que
